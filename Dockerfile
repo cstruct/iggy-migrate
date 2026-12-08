@@ -6,7 +6,7 @@
 # archives and needs no emulation to build for other architectures.
 
 # Built natively on musl, so the binary is static.
-FROM rust:1.99-alpine3.22 AS build
+FROM rust:1.100-alpine3.22 AS build
 RUN apk add --no-cache build-base cmake perl
 WORKDIR /src
 COPY . .
